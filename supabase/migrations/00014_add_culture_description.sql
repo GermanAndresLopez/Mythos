@@ -1,0 +1,4 @@
+ALTER TABLE cultures ADD COLUMN IF NOT EXISTS description TEXT;
+ALTER TABLE cultures ADD COLUMN IF NOT EXISTS characteristics TEXT;
+ALTER TABLE cultures ADD COLUMN IF NOT EXISTS religion TEXT;
+ALTER TABLE cultures ADD COLUMN IF NOT EXISTS notable_achievements TEXT;

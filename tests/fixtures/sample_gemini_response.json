@@ -1,0 +1,63 @@
+{
+  "myth_title": "Diluvio universal",
+  "myth_description": "Relato de una gran inundación enviada por fuerzas divinas que destruye la civilización, con uno o pocos supervivientes elegidos que preservan la vida en una embarcación o refugio.",
+  "accounts": [
+    {
+      "culture_name": "Mesopotamia (Sumeria)",
+      "culture_language_family": "Sumeria",
+      "culture_period_start": -3500,
+      "culture_period_end": -2000,
+      "summary": "En la Epopeya de Gilgamesh, Utnapishtim recibe advertencia divina del dios Ea sobre un diluvio inminente. Construye un barco enorme, lleva a su familia y animales. La tormenta dura seis días. Envía aves para buscar tierra firme. Los dioses le conceden inmortalidad por sobrevivir.",
+      "year_min": -2100,
+      "year_max": -1800,
+      "year_certainty": "alto",
+      "interpretive_tradition": "academica",
+      "sources": [
+        {
+          "citation": "George, Andrew R. The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts. Oxford University Press, 2003.",
+          "source_type": "academica",
+          "url": null
+        }
+      ],
+      "motifs": ["advertencia divina", "embarcación", "animales preservados", "aves exploradoras", "superviviente único"]
+    },
+    {
+      "culture_name": "Hinduismo védico",
+      "culture_language_family": "Indoeuropea",
+      "culture_period_start": -1500,
+      "culture_period_end": -500,
+      "summary": "En el Shatapatha Brahmana, Manu encuentra un pequeño pez que le advierte de un diluvio. Manu cuida al pez hasta que crece enormemente. El pez (avatar de Vishnu) arrastra el barco de Manu a través de las aguas del diluvio hasta una montaña. Manu repuebla la tierra mediante un sacrificio ritual.",
+      "year_min": -800,
+      "year_max": -600,
+      "year_certainty": "medio",
+      "interpretive_tradition": "academica",
+      "sources": [
+        {
+          "citation": "Eggeling, Julius (trans.). The Satapatha-Brâhmana, Part I. Sacred Books of the East, Vol. 12. Oxford: Clarendon Press, 1882.",
+          "source_type": "primaria",
+          "url": null
+        }
+      ],
+      "motifs": ["advertencia divina", "embarcación", "pez divino", "montaña refugio", "superviviente único"]
+    },
+    {
+      "culture_name": "Mapuche",
+      "culture_language_family": "Mapudungun",
+      "culture_period_start": -500,
+      "culture_period_end": 1500,
+      "summary": "En la tradición oral mapuche, las serpientes Tren Tren Vilu y Cai Cai Vilu luchan causando una gran inundación. Tren Tren Vilu eleva la tierra mientras Cai Cai Vilu sube las aguas. Los supervivientes se refugian en cerros altos. La lucha entre ambas serpientes explica la geografía montañosa del territorio mapuche.",
+      "year_min": null,
+      "year_max": null,
+      "year_certainty": "bajo",
+      "interpretive_tradition": "academica",
+      "sources": [
+        {
+          "citation": "Dowling, Jorge. Religión, chamanismo y mitología mapuches. Editorial Universitaria, Santiago, 1971.",
+          "source_type": "academica",
+          "url": null
+        }
+      ],
+      "motifs": ["serpientes cósmicas", "montaña refugio", "lucha divina", "supervivientes múltiples"]
+    }
+  ]
+}
